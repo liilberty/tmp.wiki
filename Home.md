@@ -28,7 +28,8 @@
 Клиент(Мильчакова Анастасия)
 
 # Диаграмма прецедентов использования (UseCase)
-![331880382-eab2c82a-70d2-4e46-bae0-43b1caded3a0](https://github.com/user-attachments/assets/45758632-bbf4-4397-94c2-525b39f99272)
+![tdBHr-M27EI](https://github.com/user-attachments/assets/76adf5da-54ec-4470-8460-af963c14fe30)
+
 
 
 
