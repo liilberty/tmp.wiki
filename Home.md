@@ -1,6 +1,6 @@
 # Технологии и методы программирования
 # Команда
-1. [Мильчакова Анастасия](https://github.com/liilberty)
+- [Мильчакова Анастасия](https://github.com/liilberty)
 
 # Репозиторий
 ![image](https://github.com/user-attachments/assets/2c3f975a-eba3-4f88-98eb-80d1fac4909d)
